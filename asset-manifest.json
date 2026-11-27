@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/github-pages-lab7/static/css/main.84d8362c.css",
+    "main.js": "/github-pages-lab7/static/js/main.d1019f3b.js",
+    "index.html": "/github-pages-lab7/index.html",
+    "main.84d8362c.css.map": "/github-pages-lab7/static/css/main.84d8362c.css.map",
+    "main.d1019f3b.js.map": "/github-pages-lab7/static/js/main.d1019f3b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84d8362c.css",
+    "static/js/main.d1019f3b.js"
+  ]
+}
